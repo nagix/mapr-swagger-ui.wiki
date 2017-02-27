@@ -1,6 +1,6 @@
 # mapr-swagger-ui
 
-A Swagger UI definition file and css for MapR Control System (MCS). The YAML definition files is generated from the [MapR online document](http://maprdocs.mapr.com/) by a python script. Swagger UI can run as a content of MCS at `https://<MCS node>:8443/swagger-ui/`, and you can test your REST API call using a live MapR cluster.
+A Swagger UI definition file and css for MapR Control System (MCS). The JSON definition files is generated from the [MapR online document](http://maprdocs.mapr.com/) by a python script. Swagger UI can run as a content of MCS at `https://<MCS node>:8443/swagger-ui/`, and you can test your REST API call using a live MapR cluster.
 
 See [GitHub project page](https://github.com/nagix/mapr-swagger-ui) for details on how to setup and update the Swagger definition file.
 
